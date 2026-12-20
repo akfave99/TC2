@@ -29,7 +29,7 @@ Run test_gui.py and test_updates.py with the environment Python. The guided and 
 
 ## Rights
 
-No license is granted here for original TC2 code. Third-party materials retain their own terms. See [packaging notices](macos/licenses/README.txt). Before distributing a binary, review the exact bundled libraries, their notices and corresponding source obligations, including Qt and the Python runtime dependencies. A signed binary exposes the Developer ID identity.
+Original TC2 code is licensed under the [MIT License](LICENSE). Third-party materials retain their own terms. See [packaging notices](macos/licenses/README.txt). Before distributing a binary, review the exact bundled libraries, their notices and corresponding source obligations, including Qt and the Python runtime dependencies. A signed binary exposes the Developer ID identity.
 
 ### Rebuild the release
 
