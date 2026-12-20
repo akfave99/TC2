@@ -1,0 +1,27 @@
+TC2 0.3.0 • Apple Silicon
+
+Drag TC2 to Applications. Eject this disk image, then open TC2 from Applications.
+The GUI includes its own Python, Qt and uv. No source folder is required.
+
+Choose Install / update scanners. TC2 downloads osquery, mobile tools, Android
+platform tools, community rules and indicators into this user's Application
+Support directory. An internet connection is required for installation.
+Select the Homebrew option to install or upgrade Suricata, Snort and Zeek.
+This also upgrades shared dependencies. Homebrew must already be installed
+at /opt/homebrew for this option. For live capture install Wireshark and
+its macOS capture permissions helper separately from wireshark.org.
+
+Weekly updates are optional. Enable them in the sidebar for checks at launch.
+They can update shared Homebrew dependencies. Wireshark remains separate.
+
+Run history is local, sensitive and unencrypted. Open run folders in Finder
+to review or remove saved results. ISDi has its own data store. Only analyze
+authorized devices and captures. A successful run cannot exclude compromise.
+Physical phone testing is pending.
+
+For past app contacts, open Guided forensics → Past app connections.
+Share an existing App Privacy Report to this Mac from Settings → Privacy & Security
+→ App Privacy Report on your iPhone. Add the .ndjson file and select Start,
+then Explore timeline. Turning the feature on now cannot recover older days.
+Choose Add MVT folder for archived iOS results. Usage totals do not prove
+which domain an app contacted. Use Analyze a capture only for saved packets.
